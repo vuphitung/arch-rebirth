@@ -1,0 +1,30 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Test & local runtime artifacts
+tests/.restore_drill_tmp/
+*.log
+*.bak
+*.img
+*.raw
+*.iso
+*.zip
+*.tar
+*.tar.zst
+
+# Sensitive local recovery / host audit data (never commit)
+local-recovery/
+raw-logs/
+operation_journal.json
+*.sfdisk.live
+.stage*.lock
